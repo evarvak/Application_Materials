@@ -1,58 +1,41 @@
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[11pt,letterpaper]{article}
 
-%
-% Important note:
-% This template requires the resume.cls file to be in the same directory as the
-% .tex file. The resume.cls file provides the resume style used for structuring the
-% document.
+\usepackage[left=0.6in,top=0.3in,right=0.6in,bottom=0.1in]{geometry} % Document margins
+\addtolength{\topmargin}{0.5in}
 
-%
-% Creator Peilin Li
-% Contact me via twitter/wechat: @pe1l1nl1
-% linkedin.com/peill and/or github/ppeill
-% Inspired by Peppa Pig 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[T1]{fontenc}        % Computer Modern via cm-super (has bold small caps)
+\renewcommand{\rmdefault}{cmr}  % Force CM over Latin Modern (LuaLaTeX default), which lacks bold small caps
+\usepackage{parskip}            % No paragraph indentation, space between paragraphs
+\usepackage{titlesec}           % Section header formatting
 
-%----------------------------------------------------------------------------------------
-%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
-%----------------------------------------------------------------------------------------
-
-\documentclass{resume} % Use the custom resume.cls style
-
-\usepackage[left=0.40in,top=0.3in,right=0.75in,bottom=0.1in]{geometry} % Document margins
-
-% \usepackage{fontspec}
-% \setmainfont{Times New Roman}
-
-\usepackage[T1]{fontenc}  
-
-\usepackage{fontawesome5}
-% \usepackage{times}
 \usepackage{multicol}
 \newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
 \newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
 \setlength{\columnsep}{4cm}
-\addtolength{\topmargin}{0.5in}
 
+\pagestyle{empty} % No page numbers
 
-\name{Edward Varvak} 
-
-
-% \address{Department of Mathematics \\ 5734 S University Ave \\ Chicago, IL 60637}
-\address{\texttt{evarvak@gmail.com} \ | \ \texttt{https://homepages.math.uic.edu/{\textasciitilde}evarvak/}}
+% Section headers: small caps title followed by a full-width rule
+\titleformat{\section}{\Large\bfseries\scshape}{}{0em}{}[\vspace{0.1em}\titlerule]
+\titlespacing*{\section}{0pt}{0.6em}{0.4em}
 
 \begin{document}
 
-\begin{rSection}{Profile}
+% Header
+\begin{center}
+    {\huge\bfseries\scshape Edward Varvak} \\[0.4em]
+    \texttt{evarvak@gmail.com} \ | \ \texttt{https://evarvak.github.io/}
+\end{center}
+
+\section*{Profile}
 Analytical problem solver and machine learning practitioner with a Ph.D.-level
 mathematical background. Expertise in deconstructing complex problems and developing
 cutting-edge data-driven solutions. Proven skills in Python, computer vision, and deep
 learning, demonstrated through successful industry internships. Excellent communicator
 skilled at translating technical findings for diverse audiences.
-\end{rSection}
 
 
-\begin{rSection}{Work Experience}
+\section*{Work Experience}
 
 {\bf Innovation Intern at PTC}, {\it Summer 2021} \\ 
 Researched and prototyped applications for state-of-the-art deep learning models for
@@ -85,12 +68,11 @@ indoor environments.
     localization by minimizing reprojection error.
 \end{itemize}
 
-\end{rSection}
 
 
 
 
-\begin{rSection}{Education}
+\section*{Education}
 
 {\bf Doctor of Philosophy (Ph.D.) in Mathematics} \\
 {\it University of Chicago} \hfill {\it Sep 2026--May 2027 (transfer)} \\
@@ -108,87 +90,14 @@ indoor environments.
     \item Recipient of the Kuga-Sah Award for Excellence in Mathematics.
 \end{itemize}
 
-\end{rSection}
 
 
-\begin{rSection}{Technical Skills} 
+\section*{Technical Skills}
 {\bf Programming:} Python (proficient), C++, C \\
 {\bf ML Frameworks:} PyTorch, Scikit-learn, TensorFlow \\
 {\bf Tools and Hardware:} Git, Debian Linux, Docker, NVIDIA Jetson \\
 {\bf Core Competencies:} Mathematical Modeling, Data Analysis, Problem Solving, Technical Presentations
 
-\end{rSection}
-
-
-
-% \begin{rSection}{Research and Publications}
-% \begin{enumerate}
-% \item \textit{The Mumford--Tate group of a very general Lagrangian fiber}, 
-% TBD*, 2026
-
-% \item \textit{The Monodromy of Compact Lagrangian Fibrations}, 16 pages, 
-% {\bf IMRN}, rnag057, 2026
-
-% \item \textit{Recovering Plane Nodal Curves from their Bitangents}, 12 pages, 
-% {\bf Undergraduate Honors Thesis}, \\
-% advised by Olivier Martin, 2022.
-
-% \end{enumerate}
-
-% \end{rSection}
-
-
-
-
-
-% \begin{rSection}{Organization and Service}
-% {Co-organized Graduate Algebraic Geometry Seminar (GAGS)} \hfill \textit{Fall 2025-Spring 2026} \\
-% {Judged for QED Compitition (Math Circles of Chicago)} \hfill \textit{December 2025}\\
-% {Organized Weil Conjecture Reading Group} \hfill \textit{Fall 2025} \\
-% {Organized Lie Groups Seminar} \hfill \textit{Fall 2024}
-% \end{rSection}
-
-
-
-% \begin{rSection}{Honors and Awards}
-% {Bernard Kurtin Award for research in mathematics, UIC MSCS Department} 
-% \hfill \textit{2025-2026} \\
-% {UIC RTG Grant} \hfill \textit{Fall 2025,} \\
-% \mbox{} \hfill \textit{Summer 2025,} \\
-% \mbox{} \hfill \textit{Spring-Summer 2024,} \\
-% \mbox{} \hfill \textit{Spring-Summer 2023} \\
-% {Honors in Mathematics, SBU Mathematics Department} \hfill {\em 2018-2022} \\
-% {Kuga-Sah Award for excellence in mathematics, SBU Mathematics Department} 
-% \hfill {\em 2022} \\
-% {Cum Laude, Stony Brook University} \hfill {\em 2022}
-% \end{rSection}
-
-
-
-
-% \begin{rSection}{Teaching Experience}
-% \textbf{University of Chicago}: \\
-% Math 15200: Calculus II (Graduate Student Lecturer) \hfill \textit{Fall 2026}\\
-% \\
-% \textbf{University of Illinois Chicago}: \\
-% Math 181: Calculus II (Teaching Assistant) \hfill \textit{Spring 2026} \\
-% Math 160: Finite Math for Business (Teaching Assistant) \hfill \textit{Spring 2025,} 
-% \newline \mbox{} \hfill \textit{Fall 2024,} 
-% \newline \mbox{} \hfill \textit{Fall 2023,} 
-% \newline \mbox{} \hfill \textit{Fall 2022}
-% \end{rSection}
-
-
-% \begin{rSection}{Languages}
-
-% English (Native) \\
-% Russian (Fluent)
-
-% \end{rSection}
-
-% \begin{rSection}{Skills}
-% \LaTeX, Python, C, R
-% \end{rSection} 
 
 
 \end{document}
